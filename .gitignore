@@ -1,0 +1,10 @@
+
+# ignore the dataset
+data/raw/
+data/processed/
+checkpoints/
+hf_cache/
+results/
+wandb/
+
+__pycache__
